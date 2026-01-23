@@ -1,0 +1,99 @@
+
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+}
+
+.signup{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.header{
+    display: flex;
+    justify-content: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-top: 40px;
+    font-size: 18px
+}    
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    flex-grow: 1;
+}
+
+.form-group{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-left: 0 auto;
+}
+.container label{
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 20px;
+    margin-top: 5px;
+}
+
+.container button{
+    width: 300px;
+    height: 35px;
+    border-radius: 10px;
+    margin: 15px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 20px;
+    border: 1px solid #dadce0;
+    cursor: pointer;
+    font-size: .875rem;
+    height: 46px;
+}
+img{
+    width: 20px;
+    height: 20px;
+    padding: 5px;
+}
+.container input{
+    width: 300px;
+    height: 35px;
+    border-radius: 10px;
+    margin: 15px;
+    border: 1px solid #dadce0;
+}
+
+#sign-btn{
+    background-color: #a7a7af;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+hr{
+  width: 300px;
+  border: none;
+  border-top: 1px solid #e5e5e5;
+}
+
+.footer{
+    background-color: rgba(210, 61, 61, 0.02);
+    width: 100%;
+    padding: 2rem 1.5rem;
+    display: flex;
+    margin-top: auto;
+    justify-content: center;
+    text-align: center;
+    cursor: text;
+    font-family:Arial, Helvetica, sans-serif;
+    color: #868b93;
+    font-size: .875rem;
+}
