@@ -43,7 +43,7 @@ html, body {
 }
 
 .container button{
-    width: 300px;
+    width: 350px;
     height: 35px;
     border-radius: 10px;
     margin: 15px;
@@ -63,7 +63,7 @@ img{
     padding: 5px;
 }
 .container input{
-    width: 300px;
+    width: 350px;
     height: 35px;
     border-radius: 10px;
     margin: 15px;
@@ -79,7 +79,7 @@ img{
 }
 
 hr{
-  width: 300px;
+  width: 350px;
   border: none;
   border-top: 1px solid #e5e5e5;
 }
